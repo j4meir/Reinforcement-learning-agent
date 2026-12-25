@@ -1,0 +1,44 @@
+{
+  "random": {
+    "mean_return_across_seeds": 23.313333333333333,
+    "std_return_across_seeds": 1.0803857335846918,
+    "success_rate_across_seeds": 0.0,
+    "per_seed_mean_return": [
+      22.73,
+      24.56,
+      22.65
+    ]
+  },
+  "untrained": {
+    "mean_return_across_seeds": 36.71333333333333,
+    "std_return_across_seeds": 47.3254396000009,
+    "success_rate_across_seeds": 0.0,
+    "per_seed_mean_return": [
+      91.36,
+      9.45,
+      9.33
+    ]
+  },
+  "trained": {
+    "mean_return_across_seeds": 378.2033333333334,
+    "std_return_across_seeds": 210.95801485919736,
+    "success_rate_across_seeds": 0.6666666666666666,
+    "per_seed_mean_return": [
+      500.0,
+      134.61,
+      500.0
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes_per_evaluation": 100,
+  "training_episodes": 1500,
+  "solved_at_episode": {
+    "0": null,
+    "1": null,
+    "2": null
+  }
+}

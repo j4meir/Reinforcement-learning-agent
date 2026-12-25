@@ -1,0 +1,25 @@
+{
+  "seed": 2,
+  "episodes": 1500,
+  "env_steps": 252053,
+  "gradient_steps": 251054,
+  "wall_clock_seconds": 374.4,
+  "solved_at_episode": null,
+  "final_100_mean_return": 255.91,
+  "config": {
+    "hidden_size": 128,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "buffer_size": 50000,
+    "learning_starts": 1000,
+    "target_update_every": 500,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay_steps": 10000,
+    "grad_clip": 10.0,
+    "seed": 2
+  },
+  "model_path": "/home/claude/reinforcement-learning-agent/models/dqn_cartpole_seed2.pt",
+  "log_path": "/home/claude/reinforcement-learning-agent/results/metrics/train_seed2.csv"
+}

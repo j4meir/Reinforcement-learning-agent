@@ -1,0 +1,8 @@
+# Versions used to produce the results in documentation/Technical_Report.docx
+# Python 3.13
+gymnasium==1.4.0
+pygame==2.6.1        # required by Gymnasium for rgb_array rendering (screenshots)
+torch==2.16.0        # PyTorch; CPU-only execution, no GPU needed
+numpy>=1.26
+matplotlib>=3.8
+python-docx>=1.1     # only needed to rebuild the Word report

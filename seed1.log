@@ -1,0 +1,92 @@
+=== seed 1: baselines ===
+=== seed 1: training for 1500 episodes ===
+[seed 1] episode   25 | steps     594 | return  33.0 | avg25   23.8 | eps 0.944 |    0.0s
+[seed 1] episode   50 | steps    1080 | return  20.0 | avg50   21.6 | eps 0.897 |    0.2s
+[seed 1] episode   75 | steps    1582 | return  28.0 | avg75   21.1 | eps 0.850 |    1.0s
+[seed 1] episode  100 | steps    2126 | return  21.0 | avg100   21.3 | eps 0.798 |    1.6s
+[seed 1] episode  125 | steps    2684 | return  22.0 | avg100   20.9 | eps 0.745 |    2.2s
+[seed 1] episode  150 | steps    3322 | return  33.0 | avg100   22.4 | eps 0.684 |    2.9s
+[seed 1] episode  175 | steps    4341 | return  46.0 | avg100   27.6 | eps 0.588 |    4.0s
+[seed 1] episode  200 | steps    5431 | return  31.0 | avg100   33.0 | eps 0.484 |    5.3s
+[seed 1] episode  225 | steps    8235 | return 108.0 | avg100   55.5 | eps 0.218 |    8.5s
+[seed 1] episode  250 | steps   11752 | return 171.0 | avg100   84.3 | eps 0.050 |   13.8s
+[seed 1] episode  275 | steps   14917 | return 107.0 | avg100  105.8 | eps 0.050 |   17.6s
+[seed 1] episode  300 | steps   18736 | return  22.0 | avg100  133.1 | eps 0.050 |   22.2s
+[seed 1] episode  325 | steps   22172 | return 124.0 | avg100  139.4 | eps 0.050 |   26.7s
+[seed 1] episode  350 | steps   25287 | return 120.0 | avg100  135.3 | eps 0.050 |   31.1s
+[seed 1] episode  375 | steps   29960 | return 144.0 | avg100  150.4 | eps 0.050 |   37.0s
+[seed 1] episode  400 | steps   38515 | return 500.0 | avg100  197.8 | eps 0.050 |   50.2s
+[seed 1] episode  425 | steps   43222 | return  14.0 | avg100  210.5 | eps 0.050 |   58.2s
+[seed 1] episode  450 | steps   49939 | return 287.0 | avg100  246.5 | eps 0.050 |   66.3s
+[seed 1] episode  475 | steps   60572 | return 500.0 | avg100  306.1 | eps 0.050 |   82.3s
+[seed 1] episode  500 | steps   70841 | return 248.0 | avg100  323.3 | eps 0.050 |   97.1s
+[seed 1] episode  525 | steps   74420 | return  13.0 | avg100  312.0 | eps 0.050 |  102.5s
+[seed 1] episode  550 | steps   83813 | return 500.0 | avg100  338.7 | eps 0.050 |  116.9s
+[seed 1] episode  575 | steps   94011 | return  40.0 | avg100  334.4 | eps 0.050 |  134.0s
+[seed 1] episode  600 | steps   98115 | return  74.0 | avg100  272.7 | eps 0.050 |  140.4s
+[seed 1] episode  625 | steps  107546 | return 500.0 | avg100  331.3 | eps 0.050 |  155.8s
+[seed 1] episode  650 | steps  115591 | return  53.0 | avg100  317.8 | eps 0.050 |  168.9s
+[seed 1] episode  675 | steps  123777 | return 500.0 | avg100  297.7 | eps 0.050 |  182.5s
+[seed 1] episode  700 | steps  134685 | return  84.0 | avg100  365.7 | eps 0.050 |  201.0s
+[seed 1] episode  725 | steps  145071 | return 237.0 | avg100  375.2 | eps 0.050 |  219.9s
+[seed 1] episode  750 | steps  147809 | return  23.0 | avg100  322.2 | eps 0.050 |  224.3s
+[seed 1] episode  775 | steps  148846 | return  17.0 | avg100  250.7 | eps 0.050 |  225.8s
+[seed 1] episode  800 | steps  149515 | return  15.0 | avg100  148.3 | eps 0.050 |  226.7s
+[seed 1] episode  825 | steps  150991 | return  87.0 | avg100   59.2 | eps 0.050 |  228.8s
+[seed 1] episode  850 | steps  152522 | return  75.0 | avg100   47.1 | eps 0.050 |  231.1s
+[seed 1] episode  875 | steps  154346 | return 104.0 | avg100   55.0 | eps 0.050 |  233.7s
+[seed 1] episode  900 | steps  156397 | return  94.0 | avg100   68.8 | eps 0.050 |  237.0s
+[seed 1] episode  925 | steps  158541 | return  89.0 | avg100   75.5 | eps 0.050 |  241.6s
+[seed 1] episode  950 | steps  160273 | return  15.0 | avg100   77.5 | eps 0.050 |  245.2s
+[seed 1] episode  975 | steps  162057 | return  93.0 | avg100   77.1 | eps 0.050 |  248.1s
+[seed 1] episode 1000 | steps  164026 | return  89.0 | avg100   76.3 | eps 0.050 |  251.3s
+[seed 1] episode 1025 | steps  165808 | return  18.0 | avg100   72.7 | eps 0.050 |  254.6s
+[seed 1] episode 1050 | steps  167421 | return  54.0 | avg100   71.5 | eps 0.050 |  257.5s
+[seed 1] episode 1075 | steps  169156 | return  96.0 | avg100   71.0 | eps 0.050 |  260.8s
+[seed 1] episode 1100 | steps  170901 | return 104.0 | avg100   68.8 | eps 0.050 |  263.9s
+[seed 1] episode 1125 | steps  172483 | return  12.0 | avg100   66.8 | eps 0.050 |  267.0s
+[seed 1] episode 1150 | steps  173921 | return  94.0 | avg100   65.0 | eps 0.050 |  269.4s
+[seed 1] episode 1175 | steps  175260 | return  88.0 | avg100   61.0 | eps 0.050 |  271.6s
+[seed 1] episode 1200 | steps  176676 | return  48.0 | avg100   57.8 | eps 0.050 |  274.2s
+[seed 1] episode 1225 | steps  178837 | return 161.0 | avg100   63.5 | eps 0.050 |  277.7s
+[seed 1] episode 1250 | steps  183076 | return 236.0 | avg100   91.5 | eps 0.050 |  285.8s
+[seed 1] episode 1275 | steps  189028 | return 500.0 | avg100  137.7 | eps 0.050 |  298.9s
+[seed 1] episode 1300 | steps  192997 | return 138.0 | avg100  163.2 | eps 0.050 |  305.5s
+[seed 1] episode 1325 | steps  195723 | return 134.0 | avg100  168.9 | eps 0.050 |  309.8s
+[seed 1] episode 1350 | steps  199824 | return 500.0 | avg100  167.5 | eps 0.050 |  316.6s
+[seed 1] episode 1375 | steps  210997 | return 500.0 | avg100  219.7 | eps 0.050 |  337.2s
+[seed 1] episode 1400 | steps  217978 | return 500.0 | avg100  249.8 | eps 0.050 |  349.2s
+[seed 1] episode 1425 | steps  222562 | return  16.0 | avg100  268.4 | eps 0.050 |  356.1s
+[seed 1] episode 1450 | steps  227273 | return 252.0 | avg100  274.5 | eps 0.050 |  364.6s
+[seed 1] episode 1475 | steps  232590 | return 259.0 | avg100  215.9 | eps 0.050 |  372.9s
+[seed 1] episode 1500 | steps  235801 | return 123.0 | avg100  178.2 | eps 0.050 |  377.7s
+=== seed 1: evaluating trained agent ===
+{
+  "random": {
+    "episodes": 100,
+    "mean_return": 24.56,
+    "std_return": 15.43911914585803,
+    "min_return": 10.0,
+    "max_return": 81.0,
+    "mean_length": 24.56,
+    "success_rate": 0.0
+  },
+  "untrained": {
+    "episodes": 100,
+    "mean_return": 9.45,
+    "std_return": 0.8291561975888498,
+    "min_return": 8.0,
+    "max_return": 11.0,
+    "mean_length": 9.45,
+    "success_rate": 0.0
+  },
+  "trained": {
+    "episodes": 100,
+    "mean_return": 134.61,
+    "std_return": 10.830415504494736,
+    "min_return": 117.0,
+    "max_return": 164.0,
+    "mean_length": 134.61,
+    "success_rate": 0.0
+  }
+}

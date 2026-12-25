@@ -1,0 +1,75 @@
+{
+  "seed": 1,
+  "environment": {
+    "env_id": "CartPole-v1",
+    "observation_dim": 4,
+    "observation_names": [
+      "cart_position",
+      "cart_velocity",
+      "pole_angle",
+      "pole_angular_velocity"
+    ],
+    "n_actions": 2,
+    "action_names": [
+      "push_left",
+      "push_right"
+    ],
+    "max_episode_steps": 500,
+    "reward_per_step": 1.0,
+    "solved_threshold": 475.0
+  },
+  "random": {
+    "episodes": 100,
+    "mean_return": 24.56,
+    "std_return": 15.43911914585803,
+    "min_return": 10.0,
+    "max_return": 81.0,
+    "mean_length": 24.56,
+    "success_rate": 0.0
+  },
+  "untrained": {
+    "episodes": 100,
+    "mean_return": 9.45,
+    "std_return": 0.8291561975888498,
+    "min_return": 8.0,
+    "max_return": 11.0,
+    "mean_length": 9.45,
+    "success_rate": 0.0
+  },
+  "trained": {
+    "episodes": 100,
+    "mean_return": 134.61,
+    "std_return": 10.830415504494736,
+    "min_return": 117.0,
+    "max_return": 164.0,
+    "mean_length": 134.61,
+    "success_rate": 0.0
+  },
+  "solved_at_episode": null,
+  "training": {
+    "seed": 1,
+    "episodes": 1500,
+    "env_steps": 235801,
+    "gradient_steps": 234802,
+    "wall_clock_seconds": 377.7,
+    "solved_at_episode": null,
+    "final_100_mean_return": 178.23,
+    "config": {
+      "hidden_size": 128,
+      "gamma": 0.99,
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "buffer_size": 50000,
+      "learning_starts": 1000,
+      "target_update_every": 500,
+      "eps_start": 1.0,
+      "eps_end": 0.05,
+      "eps_decay_steps": 10000,
+      "grad_clip": 10.0,
+      "seed": 1
+    },
+    "model_path": "/home/claude/reinforcement-learning-agent/models/dqn_cartpole_seed1.pt",
+    "log_path": "/home/claude/reinforcement-learning-agent/results/metrics/train_seed1.csv"
+  },
+  "decision_trace": "/home/claude/reinforcement-learning-agent/results/metrics/decision_trace_seed1.csv"
+}
